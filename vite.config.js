@@ -4,10 +4,10 @@ import vue from '@vitejs/plugin-vue'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [vue()],
+  //resolve是添加的别名，引入src中内容可更高效
   resolve:{
     alias:[
       {
-        //引入src中内容可更高效
         find:'@',
         replacement:'/src'
       }
